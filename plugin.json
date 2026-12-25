@@ -1,7 +1,7 @@
 {
   "id": "neodex.themeardoise",
   "name": "Thème Tableau noir",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "NDesumeur",
   "icon": "icon.png",
   "neobase": ">=4.1.0",
@@ -30,7 +30,9 @@
       "light": "#ffd1dc",
       "third": "#9fd8ff",
       "lift": 3,
-      "about": "Un vrai tableau noir d’école : traits à la craie blanche, rose et bleue, cadre en bois, traces de chiffon."
+      "about": "Un vrai tableau noir d’école : traits à la craie blanche, rose et bleue, cadre en bois, traces de chiffon.",
+      "css": "ardoise.css",
+      "taskbar": "ardoise-barre.css"
     }
   ]
 }
