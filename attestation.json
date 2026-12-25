@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.themeardoise",
   "repo": "NDesumeur/neodex-plugin-theme-ardoise",
-  "version": "1.0.0",
-  "sha256": "16f8e02d8f1759f403a61736d5dd234ca1f612434ee022e22bc60d77cf42c3da",
-  "approvedAt": "2026-11-22T19:05:25.603Z",
+  "version": "1.1.0",
+  "sha256": "edfa8e2346f89e889c6dc284770ec195a946fa3b6cabd43e73b069867c2b972c",
+  "approvedAt": "2026-12-25T02:28:41.674Z",
   "neobase": ">=4.1.0",
-  "signature": "kFXsuApHP8cK/ZY6UR+ERBvwk8/+9giv73xl/KYqV4BZaYuZrA6X28jhXc7k+aUYAbYkIzQlyz+vshO025cfCA=="
+  "signature": "oELuCyXrM6lht2ir4c1Q2TJxZmtRdtDBftO6i04QN3S1XeK7aPOYIWZTWWNnnZA81SysG1dbbP0L0R8Veh1SBQ=="
 }
